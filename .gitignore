@@ -22,8 +22,8 @@ Thumbs.db
 .ipynb_checkpoints/
 
 # folders
-Audio-to-text Model/my_librispeech_data
-MNIST data Model/data
-MNIST data Model/images
+Audio-to-text Model/my_librispeech_data/
+MNIST data Model/data/
+MNIST data Model/images/
 data/
 datasets/
